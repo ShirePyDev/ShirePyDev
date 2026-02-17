@@ -1,16 +1,20 @@
-## Hi there 👋
+# Yusuf Khalid
 
-<!--
-**ShirePyDev/ShirePyDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Security Researcher focused on building safe and trustworthy LLM systems.
 
-Here are some ideas to get you started:
+## 🔐 Research Focus
+- Prompt Injection Detection
+- Runtime Agent Guardrails
+- Policy-Based AI Monitoring
+- Risk-Aware Tool Execution
+- LLM Security Evaluation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Technical Stack
+Python | PyTorch | Transformers | LangChain | SQL | Security Evaluation Frameworks
+
+## 📂 Featured Projects
+- Runtime Agent Guard (policy-driven LLM control system)
+- Prompt Injection Detection System (PIDS)
+- Agentic AI Security Research
+
+Currently pursuing M.S. in AI Convergence (Cybersecurity + LLM Systems)
